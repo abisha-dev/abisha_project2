@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("pretty.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    font-family: "poppins",sans-serif;
+        display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 50px;
+}
+
+.login-box {
+    width: 410px;
+    /* colored gradient background instead of plain white */
+        /* match the page image inside the box with a soft tint + blur */
+        background-image: linear-gradient(135deg, rgba(203, 221, 214, 0.3), rgba(210, 228, 221, 0.18)),
+                          url("pretty.jpg");
+        background-blend-mode: overlay;
+        background-size: cover;
+        background-position: left center;
+        background-attachment: fixed;
+    color: #ffffff;
+    backdrop-filter: blur(6px);
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.32);
+    margin: 0;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.login-box h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.input-group {
+    margin-bottom: 15px;
+      position: relative;
+}
+
+.input-group label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    display: block;
+    color: rgba(255,255,255,0.9);
+}
+
+.input-group input {
+    width: 95%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.22);
+    background: rgba(255,255,255,0.95);
+    color: #222;
+    
+    position: relative;
+}
+.sub-text {
+    text-align: center;
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.eye {
+    position: absolute;
+    right: 12px;
+    top: 65%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    color: #444;
+}
+
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #e2e3e4;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.btn:hover {
+    background: #ccced2;
+}
+.signup-text {
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+
+
+
+
